@@ -8,3 +8,4 @@ def find_two_smallest(numbers):
     numbers_copy.remove(smallest)
     second_smallest = min(numbers_copy)
     return smallest, second_smallest
+    #dfdsfs
